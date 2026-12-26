@@ -1,0 +1,9 @@
+# Code::Blocks build output
+bin/
+obj/
+*.o
+*.exe
+*.depend
+*.layout
+*.bak
+.planning/
